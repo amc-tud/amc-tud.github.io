@@ -37,15 +37,15 @@ Postdoc, online (2021)
 
 ## RAs and Students
 
-- Jiani Ge, MSc candidate *- now PhD candidate at JLU Gießen*
-- Antonia Anouk Bielefeldt, MSc candidate *- now PhD candidate at TU Berlin*
-- Aleksandra Zinoveva *now PhD candidate at MPIB Berlin*
-- Tara Beilner *- now PhD candidate at LMU Munich*
+- Jiani Ge, MSc candidate *- now PhD researcher at JLU Gießen*
+- Antonia Anouk Bielefeldt, MSc candidate *- now PhD researcher at TU Berlin*
+- Aleksandra Zinoveva *now PhD researcher at MPIB Berlin*
+- Tara Beilner *- now PhD researcher at LMU Munich*
 - Anna Faschinger
 - Josefine Hebisch *- PhD at UKE Hamburg*
 - Gabriele Inciuraite  
 - Yoonsang Lee  
-- Ivan Padezhki, BSc candidate *- now PhD candidate at University of Granada* 
+- Ivan Padezhki, BSc candidate *- now PhD researcher at University of Granada* 
 - Clara Wicharz, BSc candidate  
 - Zhiqi Kang  
 - Agnessa Karapetian *- PhD at FU Berlin*  
