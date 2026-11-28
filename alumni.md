@@ -39,7 +39,7 @@ Postdoc, online (2021)
 
 - Jiani Ge, MSc candidate *- now PhD researcher at JLU Gießen*
 - Antonia Anouk Bielefeldt, MSc candidate *- now PhD researcher at TU Berlin*
-- Aleksandra Zinoveva *now PhD researcher at MPIB Berlin*
+- Aleksandra Zinoveva *- now PhD researcher at MPIB Berlin*
 - Tara Beilner *- now PhD researcher at LMU Munich*
 - Anna Faschinger
 - Josefine Hebisch *- PhD at UKE Hamburg*
