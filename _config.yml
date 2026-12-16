@@ -1,10 +1,14 @@
 
 
 # Site settings
-title: Adaptive Memory & Cognition - TUD
-title2: AMC
-email: your-email@domain.com
-description: "Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description."
+title: "Adaptive Memory and Cognition Research Group | TU Dresden"
+title2: "AMC"
+email: ""
+description: "The Adaptive Memory and Cognition Research Group at TU Dresden investigates human working memory, memory-based decision making, learning, and cognitive neuroscience using experimental and computational methods."
+
+url: "https://amc-tud.github.io"
+baseurl: ""
+
 
 collections:
   team:
